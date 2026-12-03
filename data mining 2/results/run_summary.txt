@@ -1,0 +1,19 @@
+Cardiovascular disease classification experiment
+Selected model (highest mean cross-validation F1): ANN
+Cross-validation: stratified 3-fold on 10,000 training rows
+Holdout test rows: 13,730
+Holdout accuracy: 0.7259
+Holdout precision: 0.7453
+Holdout recall: 0.6773
+Holdout F1-score: 0.7097
+
+Data cleaning:
+  input_rows: 70,000
+  duplicate_ids_removed: 0
+  missing_or_non_numeric_removed: 0
+  invalid_measurements_removed: 1,354
+  invalid_category_codes_removed: 0
+  clean_rows: 68,646
+
+This educational model is not a medical diagnosis or clinical decision tool.
+Predictions require validation by qualified healthcare professionals.
